@@ -1,4 +1,5 @@
 const deliveryTime = "5 à 10 jours max" as const;
+const web3formsKey: string = "b25629fc-cce0-4199-9120-a1dd292f2ab9";
 
 export const site = {
   name: "KB Agency",
@@ -11,8 +12,7 @@ export const site = {
   depositPercent: 50,
   deliveryTime,
   revisionPeriod: "1 mois",
-  // Web3Forms — https://web3forms.com (gratuit). Remplace par ta clé pour recevoir les demandes par email.
-  web3formsKey: "b25629fc-cce0-4199-9120-a1dd292f2ab9",
+  web3formsKey,
 } as const;
 
 export const navLinks = [
