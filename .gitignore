@@ -1,0 +1,13 @@
+node_modules
+dist
+.DS_Store
+*.local
+.env
+.env.*
+
+# Imports / archives temporaires
+_claude_import/
+_claude_v2/
+*.zip
+logo-source.png
+make_og.py

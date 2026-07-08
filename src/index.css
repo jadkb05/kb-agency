@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans antialiased text-kb-navy bg-white;
+  }
+
+  ::selection {
+    @apply bg-kb-gold/25 text-kb-navy-deep;
+  }
+}
+
+@layer components {
+  .section-container {
+    @apply mx-auto max-w-[1180px] px-6;
+  }
+
+  .section-label {
+    @apply inline-block font-display font-semibold text-[13px] tracking-[0.15em] uppercase text-kb-gold mb-4;
+  }
+
+  .section-title {
+    @apply font-display text-3xl sm:text-4xl font-extrabold text-kb-navy tracking-tight leading-tight;
+  }
+
+  .section-subtitle {
+    @apply mt-4 text-lg text-kb-gray leading-relaxed;
+  }
+
+  .gold-text {
+    @apply bg-gold-gradient bg-clip-text text-transparent;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-[10px] px-8 py-[15px]
+      font-display font-semibold text-base bg-gold-gradient text-kb-navy-deep shadow-gold
+      transition-all duration-300 hover:-translate-y-0.5 hover:shadow-gold-lg whitespace-nowrap;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-[10px] px-8 py-[15px]
+      font-display font-semibold text-base bg-transparent border-2 border-kb-navy text-kb-navy
+      transition-all duration-300 hover:bg-kb-navy hover:text-white whitespace-nowrap;
+  }
+
+  .card {
+    @apply rounded-2xl border border-kb-border bg-white shadow-card transition-all duration-300;
+  }
+
+  .card:hover {
+    @apply -translate-y-1.5 shadow-card-strong;
+  }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition:
+    opacity 0.7s ease-out,
+    transform 0.7s ease-out;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
